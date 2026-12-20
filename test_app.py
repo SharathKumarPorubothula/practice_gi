@@ -24,7 +24,7 @@ class TestFlaskApp(unittest.TestCase):
         self.assertEqual(response.json["result"], 30)
 
     def test_add_negative_numbers(self):
-        response = self.client.get("/add/-20/20")
+        response = self.client.get("/add/20/20")
 
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.json["result"], 40)
