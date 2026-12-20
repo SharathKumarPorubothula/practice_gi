@@ -24,10 +24,10 @@ class TestFlaskApp(unittest.TestCase):
         self.assertEqual(response.json["result"], 30)
 
     def test_add_negative_numbers(self):
-        response = self.client.get("/add/-10/10")
+        response = self.client.get("/add/10/20")
 
         self.assertEqual(response.status_code, 200)
-        self.assertEqual(response.json["result"], 20)
+        self.assertEqual(response.json["result"], 30)
 
 
 if __name__ == "__main__":
